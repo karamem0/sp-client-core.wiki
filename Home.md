@@ -1,0 +1,12 @@
+- [Getting Started](./Getting-Started)
+- [Telemetry](./Telemetry)
+- Login
+  - Microsoft Entra ID
+    - [Device Code Login](./Microsoft-Entra-ID-Device-Code-Login)
+    - [Client Credential Login](./Microsoft-Entra-ID-Client-Credential-Login)
+    - [Cached Login](./Microsoft-Entra-ID-Cached-Login)
+  - SharePoint
+    - [Client Credential Login](./SharePoint-Client-Credential-Login)
+- [Logout](./Logout)
+- [List and List Items](./List-and-List-Items)
+- [Folders and Files](./Folders-and-Files)

@@ -1,0 +1,1 @@
+SPClientCore gathers telemetry data to measure performance using Application Insights. If you don't agree to send telemetry data, set the environment variable `POWERSHELL_TELEMETRY_OPTOUT` or `SPCLIENT_TELEMETRY_OPTOUT` to `true`, `yes`, or `1`.

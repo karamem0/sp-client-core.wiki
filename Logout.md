@@ -1,0 +1,3 @@
+When you log in, your authentication information is cached locally to make future logins faster and more convenient. The cache file is stored at `~/.sp-client-core/oauthtoken.json` on your device. This file contains the access token and related information used for authentication with SharePoint Online.
+
+If you want to remove the cached login information and ensure that your credentials are no longer stored locally, you can use the `Disconnect-KshSite` cmdlet. This will delete the cache file, requiring you to re-authenticate the next time you log in. This is useful for security purposes, especially on shared or public computers.
